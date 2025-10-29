@@ -1,0 +1,8 @@
+package Library;
+
+public class InvalidBookIDException extends Exception {
+    public InvalidBookIDException(String message) {
+        super(message);
+    }
+}
+
